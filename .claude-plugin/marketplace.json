@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "review-kit",
+  "description": "Review skills for Claude Code: first-time-user review of screens and documents, and a 15-question check of AI-written reports.",
+  "owner": {
+    "name": "주식회사 에스프로",
+    "email": "SUPPORT_EMAIL_TBD"
+  },
+  "plugins": [
+    {
+      "name": "review-kit",
+      "description": "Two review skills: check a screen or document as a first-time user would, and check an AI-written report against 15 questions before relying on it.",
+      "version": "0.1.0",
+      "author": {
+        "name": "주식회사 에스프로"
+      },
+      "source": "./plugins/review-kit",
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}
