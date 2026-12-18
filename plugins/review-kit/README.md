@@ -14,7 +14,7 @@ Two review skills for Claude Code. Each one returns the same kind of verdict tab
 ## Quick start
 
 1. Install (Claude Code 2.1.275 or later):
-   - `/plugin marketplace add OWNER/REPO`
+   - `/plugin marketplace add espro-labs/review-kit`
    - `/plugin install review-kit@review-kit`
 2. Ask in plain words, for example:
    - "Review http://127.0.0.1:3000 as a first-time visitor would."

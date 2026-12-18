@@ -12,7 +12,7 @@ A Claude Code plugin with two review skills:
 ## Install
 
 ```
-/plugin marketplace add OWNER/REPO
+/plugin marketplace add espro-labs/review-kit
 /plugin install review-kit@review-kit
 ```
 
