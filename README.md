@@ -9,20 +9,17 @@ A Claude Code plugin with two review skills:
 - **first-visitor-review** — checks a screen or document the way a first-time user would (10 questions, up to 5 fixes).
 - **ai-output-check** — checks an AI-written report against 15 questions before anyone relies on it (Pass / Fail / Cannot judge).
 
-## Install
+## Get it
 
-```
-/plugin marketplace add espro-labs/review-kit
-/plugin install review-kit@review-kit
-```
+Find **Review Kit** in the Claude plugin directory and add it from there.
 
-Full guide, examples and data notes: [`plugins/review-kit/README.md`](plugins/review-kit/README.md)
+Full guide, examples and data notes: [plugin guide](plugins/review-kit/README.md)
 
 ## Support
 
 - Questions and bugs: open an issue in this repository.
-- Security reports: see [`SECURITY.md`](SECURITY.md).
+- Security reports: see the [security policy](SECURITY.md).
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MIT — see the [license](LICENSE).

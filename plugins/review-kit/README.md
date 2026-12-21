@@ -13,11 +13,9 @@ Two review skills for Claude Code. Each one returns the same kind of verdict tab
 
 ## Quick start
 
-1. Install (Claude Code 2.1.275 or later):
-   - `/plugin marketplace add espro-labs/review-kit`
-   - `/plugin install review-kit@review-kit`
+1. Add Review Kit from the Claude plugin directory (Claude Code 2.1.275 or later).
 2. Ask in plain words, for example:
-   - "Review http://127.0.0.1:3000 as a first-time visitor would."
+   - "Review my local preview page as a first-time visitor would."
    - "Can I trust this report before I send it to a customer?" (paste the report or give a file path)
 3. Or name the skill directly: `review-kit:first-visitor-review` or `review-kit:ai-output-check`.
 
@@ -62,7 +60,7 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 
 ## Requirements and data
 
-- Both skills are instructions only: no scripts, hooks or servers are installed.
+- Both skills are instructions only: no scripts, hooks or servers are included.
 - `first-visitor-review` on a screen needs a headless browser that Claude Code can drive. It works on local addresses and local files. Screenshots go to a temporary folder and should stay out of your repository. Reviewing a document needs no browser.
 - `ai-output-check` opens the sources the report cites, so those links are fetched. A source it cannot open is marked "unverified".
 - Neither skill sends results anywhere. The review appears in your Claude Code session like any other answer.
@@ -70,8 +68,7 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 
 ## Turn it off or remove it
 
-- Disable: `claude plugin disable review-kit`
-- Remove: `claude plugin uninstall review-kit`
+Open the plugin manager in Claude Code and choose Review Kit: you can turn it off or remove it there.
 
 ## Questions and issues
 

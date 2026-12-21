@@ -11,7 +11,7 @@ description: Review a screen or document the way a first-time user would, withou
 Check whether someone who has never seen this product can understand it and finish the task. This is a separate check from "tests pass".
 
 ## 0. Ground rules
-- Targets: local addresses (`http://127.0.0.1:<port>/…`), `file://` pages, or local document files. Do not open third-party sites unless the user names them.
+- Targets: local preview addresses on this computer, local HTML files, or local document files. Do not open third-party sites unless the user names them.
 - The reviewer must **not read source files**. Judge only by what is visible and clickable.
 - Report honestly: one run by one model reviewer is a signal, not proof. Always fill the "limits" line.
 

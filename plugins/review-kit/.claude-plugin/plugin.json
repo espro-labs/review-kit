@@ -1,9 +1,13 @@
 {
   "name": "review-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Two review skills: check a screen or document as a first-time user would, and check an AI-written report against 15 questions before relying on it.",
   "license": "MIT",
   "author": {
     "name": "주식회사 에스프로"
-  }
+  },
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/espro-labs/review-kit",
+  "privacyPolicyUrl": "https://github.com/espro-labs/review-kit/blob/main/plugins/review-kit/README.md#requirements-and-data",
+  "supportUrl": "https://github.com/espro-labs/review-kit/issues"
 }
