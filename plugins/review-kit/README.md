@@ -11,13 +11,12 @@ Two review skills for Claude Code. Each one returns the same kind of verdict tab
 | `first-visitor-review` | A screen or document, as a first-time user would see it. Returns a 10-question table and up to 5 fixes. | Anyone about to call a prototype, a delivered screen or a guide "done" |
 | `ai-output-check` | An AI-written report or analysis, against 15 questions. Returns a Pass / Fail / Cannot judge table and the top fixes. | Anyone about to rely on, send or publish an AI-written report |
 
-## Quick start
+## How to ask
 
-1. Add Review Kit from the Claude plugin directory (Claude Code 2.1.275 or later).
-2. Ask in plain words, for example:
+1. Ask in plain words, for example:
    - "Review my local preview page as a first-time visitor would."
    - "Can I trust this report before I send it to a customer?" (paste the report or give a file path)
-3. Or name the skill directly: `review-kit:first-visitor-review` or `review-kit:ai-output-check`.
+2. Or name the skill directly: `review-kit:first-visitor-review` or `review-kit:ai-output-check`.
 
 Tested with requests written in English and in Korean.
 
@@ -60,15 +59,11 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 
 ## Requirements and data
 
-- Both skills are instructions only: no scripts, hooks or servers are included.
+- Both skills are instructions only: nothing runs on its own and no servers are included.
 - `first-visitor-review` on a screen needs a headless browser that Claude Code can drive. It works on local addresses and local files. Screenshots go to a temporary folder and should stay out of your repository. Reviewing a document needs no browser.
 - `ai-output-check` opens the sources the report cites, so those links are fetched. A source it cannot open is marked "unverified".
 - Neither skill sends results anywhere. The review appears in your Claude Code session like any other answer.
 - One review pass by an AI model is a signal, not proof. Real users and domain experts still matter.
-
-## Turn it off or remove it
-
-Open the plugin manager in Claude Code and choose Review Kit: you can turn it off or remove it there.
 
 ## Questions and issues
 

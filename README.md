@@ -9,9 +9,7 @@ A Claude Code plugin with two review skills:
 - **first-visitor-review** — checks a screen or document the way a first-time user would (10 questions, up to 5 fixes).
 - **ai-output-check** — checks an AI-written report against 15 questions before anyone relies on it (Pass / Fail / Cannot judge).
 
-## Get it
-
-Find **Review Kit** in the Claude plugin directory and add it from there.
+## Guide
 
 Full guide, examples and data notes: [plugin guide](plugins/review-kit/README.md)
 
