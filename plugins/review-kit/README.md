@@ -65,6 +65,11 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 - Neither skill sends results anywhere. The review appears in your Claude Code session like any other answer.
 - One review pass by an AI model is a signal, not proof. Real users and domain experts still matter.
 
+## Version history
+
+- 0.1.3 — Display name "Review Kit", search keywords and a documentation link added to the listing details. No change to how either skill works.
+- 0.1.2 — First listed version.
+
 ## Questions and issues
 
 Open an issue in this plugin's repository. To report a security problem privately, see `SECURITY.md` at the repository root.
