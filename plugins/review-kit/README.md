@@ -63,6 +63,7 @@ Example output (shortened):
 
 ## Version history
 
+- 0.1.8 — Listing details only: the support link line is restored exactly as in 0.1.2.
 - 0.1.7 — Listing details only: the documentation link added in 0.1.5 is removed.
 - 0.1.6 — Report formats are shown as quoted blocks instead of code blocks. first-visitor-review now keeps every fix inside its list of at most five. Search keywords were added in 0.1.5.
 - 0.1.2 — First listed version.
