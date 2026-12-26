@@ -74,5 +74,6 @@ This result was written by generative AI. · 이 결과는 생성형 AI로 작�
 ```
 Always end the report with the generative-AI line above, even when shortening it.
 
+- Give five fixes at most, all inside the numbered list. Do not add a separate "smaller fix" or "also" line after it; leave lesser points out or mention them under Limits.
 - When a fix touches a consent or refusal choice, keep both choices equally easy: make the wanted path clearer instead of making refusal harder.
 - Keep screenshots out of the repository.
