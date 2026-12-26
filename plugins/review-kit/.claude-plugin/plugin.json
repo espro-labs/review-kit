@@ -1,6 +1,6 @@
 {
   "name": "review-kit",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "Two review skills: check a screen or document as a first-time user would, and check an AI-written report against 15 questions before relying on it.",
   "license": "MIT",
   "keywords": [

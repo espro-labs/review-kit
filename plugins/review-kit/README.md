@@ -39,7 +39,7 @@ Example output (shortened):
 
 ## ai-output-check
 
-Checks an AI-generated analysis or report before anyone relies on it. The fifteen questions (all fifteen appear in every result table; the full list is also in skills/ai-output-check/SKILL.md, section 2) catch the usual ways a convincing report goes wrong, such as one observation stated as a rule, "nothing found" without the search scope, numbers without an as-of date (the date the number was true), citations that do not exist, and guesses written as facts.
+Checks an AI-generated analysis or report before anyone relies on it. The fifteen questions (all fifteen appear in every result table; the full list is also in section 2 of the skill's own instructions) catch the usual ways a convincing report goes wrong, such as one observation stated as a rule, "nothing found" without the search scope, numbers without an as-of date (the date the number was true), citations that do not exist, and guesses written as facts.
 
 Each question gets **Pass**, **Fail** or **Cannot judge** (the document gives no evidence either way; this is never counted as a pass), with the sentence it rests on.
 
@@ -63,6 +63,7 @@ Example output (shortened):
 
 ## Version history
 
+- 0.1.9 — README wording only: two file names in running text are replaced with plain words.
 - 0.1.8 — Listing details only: the support link line is restored exactly as in 0.1.2.
 - 0.1.7 — Listing details only: the documentation link added in 0.1.5 is removed.
 - 0.1.6 — Report formats are shown as quoted blocks instead of code blocks. first-visitor-review now keeps every fix inside its list of at most five. Search keywords were added in 0.1.5.
@@ -70,5 +71,5 @@ Example output (shortened):
 
 ## Questions and issues
 
-Open an issue in this plugin's repository. To report a security problem privately, see SECURITY.md at the repository root.
+Open an issue in this plugin's repository. To report a security problem privately, see the security policy at the repository root.
 
