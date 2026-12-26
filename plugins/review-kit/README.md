@@ -8,15 +8,15 @@ Two review skills for Claude Code. Each one returns the same kind of verdict tab
 
 | Skill | What it checks | Who it is for |
 |:--|:--|:--|
-| `first-visitor-review` | A screen or document, as a first-time user would see it. Returns a 10-question table and up to 5 fixes. | Anyone about to call a prototype, a delivered screen or a guide "done" |
-| `ai-output-check` | An AI-written report or analysis, against 15 questions. Returns a Pass / Fail / Cannot judge table and the top fixes. | Anyone about to rely on, send or publish an AI-written report |
+| first-visitor-review | A screen or document, as a first-time user would see it. Returns a 10-question table and up to 5 fixes. | Anyone about to call a prototype, a delivered screen or a guide "done" |
+| ai-output-check | An AI-written report or analysis, against 15 questions. Returns a Pass / Fail / Cannot judge table and the top fixes. | Anyone about to rely on, send or publish an AI-written report |
 
 ## How to ask
 
 1. Ask in plain words, for example:
    - "Review my local preview page as a first-time visitor would."
    - "Can I trust this report before I send it to a customer?" (paste the report or give a file path)
-2. Or name the skill directly: `review-kit:first-visitor-review` or `review-kit:ai-output-check`.
+2. Or name the skill directly: review-kit:first-visitor-review or review-kit:ai-output-check.
 
 Tested with requests written in English and in Korean.
 
@@ -32,27 +32,23 @@ Use it before you call something "done". Passing tests and being understandable 
 
 Example output (shortened):
 
-```
-| Question            | Verdict | Reason                                   |
-| Q4 Cost and time    | No      | "Pro features are available" — no price  |
-| Q7 Reach a person   | No      | Only "See the docs"                      |
-Fixes (most severe first): 1. Cost is hidden · say what is free and what Pro costs · first bullet
-```
+> | Question            | Verdict | Reason                                   |
+> | Q4 Cost and time    | No      | "Pro features are available" — no price  |
+> | Q7 Reach a person   | No      | Only "See the docs"                      |
+> Fixes (most severe first): 1. Cost is hidden · say what is free and what Pro costs · first bullet
 
 ## ai-output-check
 
-Checks an AI-generated analysis or report before anyone relies on it. The fifteen questions (all fifteen appear in every result table; the full list is also in `skills/ai-output-check/SKILL.md`, section 2) catch the usual ways a convincing report goes wrong, such as one observation stated as a rule, "nothing found" without the search scope, numbers without an as-of date (the date the number was true), citations that do not exist, and guesses written as facts.
+Checks an AI-generated analysis or report before anyone relies on it. The fifteen questions (all fifteen appear in every result table; the full list is also in skills/ai-output-check/SKILL.md, section 2) catch the usual ways a convincing report goes wrong, such as one observation stated as a rule, "nothing found" without the search scope, numbers without an as-of date (the date the number was true), citations that do not exist, and guesses written as facts.
 
 Each question gets **Pass**, **Fail** or **Cannot judge** (the document gives no evidence either way; this is never counted as a pass), with the sentence it rests on.
 
 Example output (shortened):
 
-```
-| # | Result | Reason                                                         |
-| 1 | Fail   | "42 orders last Saturday" is used to claim weekly growth      |
-| 8 | Fail   | 18,400 won and 3,100 won have no as-of date                    |
-Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
-```
+> | # | Result | Reason                                                         |
+> | 1 | Fail   | "42 orders last Saturday" is used to claim weekly growth      |
+> | 8 | Fail   | 18,400 won and 3,100 won have no as-of date                    |
+> Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 
 - It does not decide whether a conclusion is true, only whether the document has earned trust.
 - It does not replace legal, medical, tax or financial advice.
@@ -60,12 +56,17 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 ## Requirements and data
 
 - Both skills are instructions only: nothing runs on its own and no servers are included.
-- `first-visitor-review` on a screen needs a headless browser that Claude Code can drive. It works on local addresses and local files. Screenshots go to a temporary folder and should stay out of your repository. Reviewing a document needs no browser.
-- `ai-output-check` opens the sources the report cites, so those links are fetched. A source it cannot open is marked "unverified".
+- first-visitor-review on a screen needs a headless browser that Claude Code can drive. It works on local addresses and local files. Screenshots go to a temporary folder and should stay out of your repository. Reviewing a document needs no browser.
+- ai-output-check opens the sources the report cites, so those links are fetched. A source it cannot open is marked "unverified".
 - Neither skill sends results anywhere. The review appears in your Claude Code session like any other answer.
 - One review pass by an AI model is a signal, not proof. Real users and domain experts still matter.
 
+## Version history
+
+- 0.1.6 — Report formats are shown as quoted blocks instead of code blocks. first-visitor-review now keeps every fix inside its list of at most five. Search keywords and a documentation link were added in 0.1.5.
+- 0.1.2 — First listed version.
+
 ## Questions and issues
 
-Open an issue in this plugin's repository. To report a security problem privately, see `SECURITY.md` at the repository root.
+Open an issue in this plugin's repository. To report a security problem privately, see SECURITY.md at the repository root.
 

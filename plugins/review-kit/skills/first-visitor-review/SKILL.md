@@ -42,37 +42,36 @@ No taste questions ("is it pretty?", "is it modern?").
 
 ## 3. Run
 **Screens** — hand this brief (fill the braces) to a reviewer agent:
-```
-You are reviewing as {user role}.
-Rule: do not open, read, or search the target's source files. Judge only from the browser.
+> You are reviewing as {user role}.
+> Rule: do not open, read, or search the target's source files. Judge only from the browser.
+>
+> Open each target with a headless browser at desktop (1280x900) and phone (360x780) widths.
+> Save full-page screenshots to a temporary folder, look at them, and actually click the buttons and fill the fields.
+> Targets: {A: …, B: …}
+> If a target allows only one entry per link (invite links, single sessions), use one browser, one context, and one page from start to finish; for the phone width, resize the same page instead of opening a new one.
+> Before pressing a button that cannot be undone, re-read the text on the screen first.
+>
+> For each target, answer yes / no / partly with a one-line reason:
+> {Q1 … Q10}
+> Also note: anything that breaks at phone width, anything that breaks with long text or many items, and dead ends (no way back).
+>
+> Final answer (under 900 characters): ① target × question table ② up to 5 fixes, most severe first, each as "problem · direction · where" ③ screenshot file names.
+> Close the browser when done and confirm no browser process is left running.
 
-Open each target with a headless browser at desktop (1280x900) and phone (360x780) widths.
-Save full-page screenshots to a temporary folder, look at them, and actually click the buttons and fill the fields.
-Targets: {A: …, B: …}
-If a target allows only one entry per link (invite links, single sessions), use one browser, one context, and one page from start to finish; for the phone width, resize the same page instead of opening a new one.
-Before pressing a button that cannot be undone, re-read the text on the screen first.
-
-For each target, answer yes / no / partly with a one-line reason:
-{Q1 … Q10}
-Also note: anything that breaks at phone width, anything that breaks with long text or many items, and dead ends (no way back).
-
-Final answer (under 900 characters): ① target × question table ② up to 5 fixes, most severe first, each as "problem · direction · where" ③ screenshot file names.
-Close the browser when done and confirm no browser process is left running.
-```
 **Documents** — give the reviewer only the document (no drafting notes) and reword the questions for "someone reading this for the first time". Replace the phone-width check with "long tables, undefined terms".
 
 ## 4. Report format
-```
-### First-visitor review — {target} · {user role} · YYYY-MM-DD
-| Question | A | B |
-| Q1 … | yes | partly — reason |
-| Total | yes n · partly n · no n | |
-Fixes (most severe first): 1. problem · direction · where …
-Recheck: after fixing, re-click only the changed behaviour → "rechecked ✅"
-Limits: single run · model reviewer · no human users
-This result was written by generative AI. · 이 결과는 생성형 AI로 작성되었습니다.
-```
+> ### First-visitor review — {target} · {user role} · YYYY-MM-DD
+> | Question | A | B |
+> | Q1 … | yes | partly — reason |
+> | Total | yes n · partly n · no n | |
+> Fixes (most severe first): 1. problem · direction · where …
+> Recheck: after fixing, re-click only the changed behaviour → "rechecked ✅"
+> Limits: single run · model reviewer · no human users
+> This result was written by generative AI. · 이 결과는 생성형 AI로 작성되었습니다.
+
 Always end the report with the generative-AI line above, even when shortening it.
 
+- Give five fixes at most, all inside the numbered list. Do not add a separate "smaller fix" or "also" line after it; leave lesser points out or mention them under Limits.
 - When a fix touches a consent or refusal choice, keep both choices equally easy: make the wanted path clearer instead of making refusal harder.
 - Keep screenshots out of the repository.

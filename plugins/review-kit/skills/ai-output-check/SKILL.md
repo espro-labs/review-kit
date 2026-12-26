@@ -51,17 +51,16 @@ AI-written analysis can read well and still be wrong. Run this check before a co
 4. Pick the top fixes: failures that touch a main conclusion first.
 
 ## 4. Output
-```
-### AI output check — {document} · {use} · YYYY-MM-DD
-| # | Result | Reason (quoted line) |
-| 1 | Pass / Fail / Cannot judge | … |
-| Total | Pass n · Fail n · Cannot judge n | |
-**Main conclusions at risk**: …
-**Top fixes (most serious first, up to 5)**: 1. problem · how to fix · where
-**Sources opened**: n of m · not opened: …
-**Limits**: one reviewer pass · reviewer is an AI model · not a substitute for a domain expert
-This result was written by generative AI. · 이 결과는 생성형 AI로 작성되었습니다.
-```
+> ### AI output check — {document} · {use} · YYYY-MM-DD
+> | # | Result | Reason (quoted line) |
+> | 1 | Pass / Fail / Cannot judge | … |
+> | Total | Pass n · Fail n · Cannot judge n | |
+> **Main conclusions at risk**: …
+> **Top fixes (most serious first, up to 5)**: 1. problem · how to fix · where
+> **Sources opened**: n of m · not opened: …
+> **Limits**: one reviewer pass · reviewer is an AI model · not a substitute for a domain expert
+> This result was written by generative AI. · 이 결과는 생성형 AI로 작성되었습니다.
+
 Always end the report with the generative-AI line above, even when shortening it.
 
 
