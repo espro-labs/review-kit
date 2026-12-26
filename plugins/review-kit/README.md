@@ -67,7 +67,8 @@ Top fixes: 1. Replace the growth claim with week-by-week counts · item 1
 
 ## Version history
 
-- 0.1.3 — Display name "Review Kit", search keywords and a documentation link added to the listing details. `first-visitor-review` now keeps every fix inside its list of at most five.
+- 0.1.4 — Display name field removed so the listing keeps its existing name. No skill changes.
+- 0.1.3 — Search keywords and a documentation link added to the listing details. `first-visitor-review` now keeps every fix inside its list of at most five.
 - 0.1.2 — First listed version.
 
 ## Questions and issues

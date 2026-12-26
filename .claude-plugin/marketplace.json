@@ -10,7 +10,7 @@
     {
       "name": "review-kit",
       "description": "Two review skills: check a screen or document as a first-time user would, and check an AI-written report against 15 questions before relying on it.",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "author": {
         "name": "주식회사 에스프로"
       },
